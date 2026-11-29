@@ -8,9 +8,6 @@ Dieses Projekt entstand ursprünglich als 800–900 Wörter umfassendes Essay zu
 * **Datenaufbereitung (PostgreSQL):** Datenbereinigung, Synchronisierung der stündlichen Zeitstempel sowie Berechnung technischer und wirtschaftlicher Kennzahlen (Autarkiegrad, saisonaler Biogas Ausgleichsbedarf, PV Marktwert und Negativpreis Risiken).
 * **Visualisierung (Power BI):** Interaktive Dashboards zur Auswertung von Erzeugung, Ladebedarf, PV Kannibalisierung und IT-gestützten Optimierungsmaßnahmen (V1G Laden, automatisierte Abregelung).
 
-## Zentrale Visualisierungen
-![PV-Kannibalisierung 2023](images/ten-file-anh-cua-ban.png)
-
 ## Projektstruktur
 * `sql/` – PostgreSQL Skripte (Datenbereinigung, Zeitstempel Abgleich, KPI-Modellierung)
 * `powerbi/` – Power-BI Berichtsdatei (`.pbix`)
